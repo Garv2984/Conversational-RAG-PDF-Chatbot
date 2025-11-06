@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+cenv/
+venv/
+*.env
+
+# Streamlit
+.streamlit/
+
+# Temp or cache files
+temp_*.pdf
+tmp/
+*.db
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
