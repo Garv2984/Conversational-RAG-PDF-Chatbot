@@ -1,1 +1,0 @@
-conda activate C:\GENAI\RAG_ChatBot_with_Doc\cenv
